@@ -1,0 +1,20 @@
+PROJET : ENOC TECH
+
+THEME :
+Mise en place d'un environnement DevOps collaboratif avec Git et GitHub.
+
+OBJECTIF GENERAL :
+Mettre en place un environnement de gestion de versions et de collaboration
+à l'aide de Git et GitHub.
+
+OUTILS UTILISES :
+- Git
+- GitHub
+- Windows
+- Invite de commandes CMD
+
+AUTEUR :
+ENOC TECH
+
+ANNEE :
+2026
