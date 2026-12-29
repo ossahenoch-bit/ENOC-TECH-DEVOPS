@@ -30,7 +30,8 @@ add(f"Python Version: {sys.version.split()[0]}")
 # DISK MONITORING
 add("\n--- DISK MONITORING ---")
 
-total, used, free = shutil.disk_usage("C:\\")
+disk_path = "C:\\" if platform.system() == "Windows" else "/"
+total, used, free = shutil.disk_usage(disk_path)
 free_percent = (free / total) * 100
 
 add(f"Total: {total / (1024**3):.2f} GB")

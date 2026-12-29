@@ -8,16 +8,18 @@ print("=" * 40)
 print("       ENOC TECH - SYSTEM CHECK")
 print("=" * 40)
 
-print("Computer:", socket.gethostname())
-print("Operating System:", platform.system())
-print("OS Version:", platform.version())
-print("Python Version:", sys.version.split()[0])
+print(f"Computer: {socket.gethostname()}")
+print(f"Operating System: {platform.system()}")
+print(f"OS Version: {platform.version()}")
+print(f"Python Version: {sys.version.split()[0]}")
 
-total, used, free = shutil.disk_usage("C:\\")
+disk_path = "C:\\" if platform.system() == "Windows" else "/"
 
-print("Disk Total:", round(total / (1024**3), 2), "GB")
-print("Disk Used:", round(used / (1024**3), 2), "GB")
-print("Disk Free:", round(free / (1024**3), 2), "GB")
+total, used, free = shutil.disk_usage(disk_path)
+
+print(f"Disk Total: {total / (1024**3):.2f} GB")
+print(f"Disk Used: {used / (1024**3):.2f} GB")
+print(f"Disk Free: {free / (1024**3):.2f} GB")
 
 print("=" * 40)
 print("System check completed successfully.")
