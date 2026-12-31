@@ -1,0 +1,30 @@
+
+name: ENOC TECH - Python CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Check Python syntax
+        run: python -m compileall -q scripts
+
+      - name: Run automated tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Run system management
+        run: python scripts/run_all.py
