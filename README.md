@@ -1,99 +1,231 @@
-# ENOC TECH - Projet DevOps
+\# ENOC TECH – SYSTEM MANAGEMENT \& DEVOPS
 
 
 
-## 1. Présentation du projet
+\## 1. Présentation du projet
 
 
 
-ENOC TECH est un projet académique portant sur la mise en place d'un environnement DevOps collaboratif à l'aide de Git et GitHub.
+ENOC TECH est un projet académique de mise en place d'un environnement de gestion et de surveillance système intégrant les pratiques DevOps.
 
 
 
-Ce projet permet de découvrir et de pratiquer les outils et méthodes utilisés dans le développement et l'administration des environnements informatiques.
+Le projet utilise Python pour automatiser certaines tâches d'administration système, de surveillance des disques, de diagnostic réseau et de génération de rapports.
 
 
 
-## 2. Objectif général
+Git et GitHub assurent le contrôle de version, tandis que GitHub Actions automatise les tests du projet.
 
 
 
-Mettre en place un environnement de travail collaboratif permettant de gérer les versions, suivre les modifications et partager les ressources d'un projet informatique.
+\## 2. Objectifs du projet
 
 
 
-## 3. Objectifs spécifiques
+\- Automatiser certaines tâches d'administration système.
+
+\- Collecter les informations du système informatique.
+
+\- Surveiller l'espace disque disponible.
+
+\- Vérifier la connectivité réseau et le fonctionnement DNS.
+
+\- Générer des rapports système.
+
+\- Enregistrer les événements avec le système de logging.
+
+\- Automatiser les tests avec Python.
+
+\- Mettre en place un pipeline CI avec GitHub Actions.
 
 
 
-- Comprendre les principes fondamentaux du DevOps.
-
-- Maîtriser les commandes essentielles de Git.
-
-- Utiliser GitHub pour héberger un dépôt distant.
-
-- Apprendre à gérer les versions d'un projet.
-
-- Organiser la documentation et les scripts.
-
-- Développer de bonnes pratiques de collaboration.
+\## 3. Technologies utilisées
 
 
 
-## 4. Technologies et outils
+\- Python 3.13
+
+\- Git
+
+\- GitHub
+
+\- GitHub Actions
+
+\- Windows
+
+\- Ubuntu (environnement CI)
+
+\- CMD (Invite de commandes)
 
 
 
-- Git
-
-- GitHub
-
-- Windows
-
-- CMD (Invite de commandes)
-
-- Visual Studio Code (prévu)
+\## 4. Fonctionnalités principales
 
 
 
-## 5. Structure du projet
+| Module | Fonction |
+
+|---|---|
+
+| system\_check.py | Informations système |
+
+| disk\_monitor.py | Surveillance du disque |
+
+| network\_check.py | Diagnostic réseau et DNS |
+
+| system\_report.py | Génération de rapports |
+
+| run\_all.py | Exécution centralisée des outils |
 
 
+
+\## 5. Tests automatisés
+
+
+
+Le projet utilise le module `unittest` de Python.
+
+
+
+Commande d'exécution :
+
+
+
+`python -m unittest discover -s tests -v`
+
+
+
+Résultat validé localement : 7 tests réussis.
+
+
+
+\## 6. Intégration continue (CI)
+
+
+
+GitHub Actions exécute automatiquement :
+
+
+
+1\. La récupération du dépôt.
+
+2\. La configuration de Python 3.13.
+
+3\. La vérification de la syntaxe Python.
+
+4\. L'exécution des tests automatisés.
+
+5\. L'exécution du programme principal.
+
+
+
+Le workflow est déclenché lors des push et des Pull Requests sur les branches `main` et `develop`.
+
+
+
+\## 7. Structure du projet
+
+
+
+```text
 
 ENOC-TECH-DEVOPS/
 
-|
+│
 
-|-- README.md
+├── .github/
 
-|-- docs/
+│   └── workflows/
 
-|   |-- presentation.txt
+│       └── python-ci.yml
 
-|-- scripts/
+│
 
-|-- captures/
+├── reports/
+
+│   └── .gitkeep
+
+│
+
+├── scripts/
+
+│   ├── system\_check.py
+
+│   ├── disk\_monitor.py
+
+│   ├── network\_check.py
+
+│   ├── system\_report.py
+
+│   └── run\_all.py
+
+│
+
+├── tests/
+
+│   └── test\_system.py
+
+│
+
+├── docs/
+
+├── .gitignore
+
+└── README.md
+
+```
 
 
 
-## 6. Auteur
+\## 8. Exécution du projet
 
 
 
-ENOC TECH
+Depuis le répertoire principal :
 
 
 
-## 7. Année
+`python scripts/run\_all.py`
 
 
 
-2026
+Pour lancer les tests :
 
 
 
-## 8. État du projet
+`python -m unittest discover -s tests -v`
 
 
 
-Projet en cours de réalisation.
+\## 9. Gestion du code source
+
+
+
+Le projet utilise deux branches principales :
+
+
+
+\- `main` : version stable.
+
+\- `develop` : branche de développement.
+
+
+
+Les modifications sont suivies avec Git et synchronisées sur GitHub.
+
+
+
+\## 10. Auteur
+
+
+
+\*\*ENOC TECH\*\*
+
+
+
+Projet académique – DevOps
+
+
+
+Année : 2026
