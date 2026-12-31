@@ -1,2 +1,4 @@
 __pycache__/
 *.py[cod]
+reports/system_report.txt
+reports/enoc_tech.log
